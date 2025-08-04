@@ -1,0 +1,30 @@
+.card-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+  }
+  
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 15px;
+    background:rgb(123 138 139 / 54%);
+    display: none; 
+    justify-content: center;
+    align-items: center;
+    color: white;
+    z-index: 1; 
+    /* transition: background 0.5s ease; */
+  }
+  
+  .card-container:hover .overlay {
+    display: flex; 
+  }
+  
+  .overlay .iconBox {
+    font-size: 24px; 
+    color: white;
+  }
+  

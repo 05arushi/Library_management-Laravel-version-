@@ -1,0 +1,22 @@
+.hoverdet:hover::after {
+    content: "Return book"; 
+    position: absolute;
+    bottom: 100%;  
+    left: 50%;
+    margin-bottom: 3px;
+    transform: translateX(-50%);
+    background-color: #199A86;  
+    color: white;  
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;  
+    white-space: nowrap;  
+    opacity: 0;  
+    visibility: hidden;  
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.hoverdet:hover::after {
+    opacity: 1;  
+    visibility: visible;
+}

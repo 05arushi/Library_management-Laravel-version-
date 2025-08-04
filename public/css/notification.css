@@ -1,0 +1,10 @@
+.backcolor {
+    padding: 10px 15px;
+     font-size: 14px;
+     background: var(--bglight);
+     display: flex;
+     align-items: center;
+     gap: 12px;
+     margin-bottom: 10px;
+     border-radius: 5px;
+ }
